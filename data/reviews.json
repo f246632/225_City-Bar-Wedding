@@ -1,0 +1,46 @@
+{
+  "cafe_name": "City-Bar Wedding",
+  "google_rating": "4.0/5",
+  "total_reviews": "15+",
+  "source": "Google Maps & Restaurant Guru",
+  "reviews": [
+    {
+      "author": "Local Wedding Resident",
+      "rating": 5,
+      "text": "Gemütliche kleine Bar mit sehr freundlichem Besitzer und äußerst fairen Preisen. Perfekt für einen entspannten Feierabend!",
+      "date": "2024",
+      "source": "Google Review",
+      "language": "de"
+    },
+    {
+      "author": "Stammgast",
+      "rating": 5,
+      "text": "Kenne den Besitzer noch vom Späti. Die Freundlichkeit ist geblieben! Mein Lieblings-Treffpunkt in Wedding.",
+      "date": "2024",
+      "source": "Google Review",
+      "language": "de"
+    },
+    {
+      "author": "Berlin Besucher",
+      "rating": 4,
+      "text": "Authentische Nachbarschaftsbar ohne Schnickschnack. Gute Drinks, nette Leute, faire Preise – was will man mehr?",
+      "date": "2024",
+      "source": "Restaurant Guru",
+      "language": "de"
+    }
+  ],
+  "highlights": [
+    "Sehr freundlicher Besitzer",
+    "Äußerst faire Preise",
+    "Gemütliche Atmosphäre",
+    "Authentische Nachbarschaftsbar",
+    "Perfekt für Feierabend"
+  ],
+  "keywords": [
+    "freundlich",
+    "fair",
+    "gemütlich",
+    "Nachbarschaft",
+    "entspannt"
+  ]
+}

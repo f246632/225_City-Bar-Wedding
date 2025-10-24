@@ -1,0 +1,409 @@
+/* ===================================
+   Responsive Design
+   Mobile-First Approach
+   =================================== */
+
+/* Tablet Devices (768px and below) */
+@media screen and (max-width: 768px) {
+
+    /* Typography Adjustments */
+    html {
+        font-size: 14px;
+    }
+
+    /* Navigation */
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: rgba(26, 26, 26, 0.98);
+        width: 100%;
+        text-align: center;
+        transition: left 0.3s ease;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.5);
+        padding: var(--spacing-md) 0;
+        gap: 0;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-menu li {
+        margin: var(--spacing-sm) 0;
+    }
+
+    .nav-link {
+        display: block;
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .nav-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+    }
+
+    .nav-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .nav-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+
+    /* Hero Section */
+    .hero {
+        height: 100vh;
+        background-attachment: scroll;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+
+    .hero-cta .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Section Spacing */
+    .section {
+        padding: var(--spacing-lg) 0;
+    }
+
+    /* Features Grid */
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Drinks Grid */
+    .drinks-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: var(--spacing-sm);
+    }
+
+    /* Reviews Grid */
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Location Content */
+    .location-content {
+        grid-template-columns: 1fr;
+    }
+
+    .location-map iframe {
+        height: 300px;
+    }
+
+    /* Contact Content */
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    /* Modal Navigation */
+    .modal-nav {
+        font-size: 2rem;
+        padding: var(--spacing-xs) var(--spacing-sm);
+    }
+
+    .modal-prev {
+        left: 10px;
+    }
+
+    .modal-next {
+        right: 10px;
+    }
+
+    .modal-close {
+        right: 20px;
+        font-size: 30px;
+    }
+}
+
+/* Mobile Devices (480px and below) */
+@media screen and (max-width: 480px) {
+
+    /* Container Padding */
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    /* Typography */
+    html {
+        font-size: 13px;
+    }
+
+    /* Navigation */
+    .nav-brand a {
+        font-size: 1.2rem;
+    }
+
+    /* Hero */
+    .hero-content {
+        padding: var(--spacing-sm);
+    }
+
+    .scroll-indicator {
+        bottom: var(--spacing-md);
+    }
+
+    /* Section Spacing */
+    .section {
+        padding: var(--spacing-md) 0;
+    }
+
+    :root {
+        --spacing-lg: 3rem;
+        --spacing-xl: 4rem;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-sm);
+    }
+
+    /* Form Elements */
+    .form-group input,
+    .form-group textarea {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+
+    /* Buttons */
+    .btn {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: 0.95rem;
+    }
+
+    /* Feature Items */
+    .feature-item {
+        padding: var(--spacing-sm);
+    }
+
+    .feature-icon {
+        font-size: 2.5rem;
+    }
+
+    /* Drink Categories */
+    .drink-category {
+        padding: var(--spacing-sm);
+    }
+
+    .category-icon {
+        font-size: 2.5rem;
+    }
+
+    /* Review Cards */
+    .review-card {
+        padding: var(--spacing-sm);
+    }
+
+    /* Info Blocks */
+    .info-block {
+        padding: var(--spacing-sm);
+    }
+
+    /* Contact Info Card */
+    .contact-info-card {
+        padding: var(--spacing-sm);
+    }
+
+    /* Social Icons */
+    .social-icons a {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+    }
+
+    /* Modal */
+    .modal-content {
+        max-width: 95%;
+    }
+
+    .modal-nav {
+        font-size: 1.5rem;
+        padding: var(--spacing-xs);
+    }
+
+    .modal-prev {
+        left: 5px;
+    }
+
+    .modal-next {
+        right: 5px;
+    }
+}
+
+/* Large Desktop (1400px and above) */
+@media screen and (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Extra Large Desktop (1920px and above) */
+@media screen and (min-width: 1920px) {
+    .container {
+        max-width: 1600px;
+    }
+
+    html {
+        font-size: 18px;
+    }
+}
+
+/* Landscape Orientation on Mobile */
+@media screen and (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding: var(--spacing-xl) 0;
+    }
+
+    .hero-content {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .hero-cta,
+    .scroll-indicator,
+    .gallery-overlay,
+    .contact-form,
+    .social-links,
+    .footer {
+        display: none;
+    }
+
+    .hero {
+        height: auto;
+        background-attachment: scroll;
+        page-break-after: always;
+    }
+
+    .section {
+        page-break-inside: avoid;
+    }
+
+    a {
+        text-decoration: underline;
+    }
+
+    a[href^="tel:"]::after {
+        content: " (" attr(href) ")";
+    }
+}
+
+/* Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --primary-color: #ffcc00;
+        --text-dark: #000000;
+        --text-light: #ffffff;
+        --bg-light: #ffffff;
+        --bg-dark: #000000;
+    }
+
+    .btn {
+        border-width: 3px;
+    }
+
+    .nav-link,
+    .feature-item,
+    .drink-category,
+    .review-card {
+        border-width: 2px;
+    }
+}
+
+/* Dark Mode Preference */
+@media (prefers-color-scheme: dark) {
+    /* Already optimized for dark mode by default */
+    .about-text,
+    .info-block {
+        background: rgba(255, 255, 255, 0.05);
+    }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+    /* Increase tap targets for touch devices */
+    .nav-link {
+        padding: var(--spacing-md);
+    }
+
+    .btn {
+        padding: calc(var(--spacing-sm) + 4px) calc(var(--spacing-md) + 8px);
+    }
+
+    .gallery-item {
+        /* Always show overlay hint on touch devices */
+        position: relative;
+    }
+
+    .gallery-item::after {
+        content: '🔍';
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+        background: rgba(212, 175, 55, 0.9);
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+    }
+}
+
+/* Hover-Capable Devices */
+@media (hover: hover) and (pointer: fine) {
+    /* Enhanced hover effects for mouse/trackpad users */
+    .gallery-item {
+        transition: transform var(--transition-normal);
+    }
+
+    .gallery-item:hover {
+        transform: scale(1.02);
+    }
+}
